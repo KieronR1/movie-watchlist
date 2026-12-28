@@ -12,9 +12,9 @@
         "id": "m2",
         "title": "Spirited Away",
         "year": 2001,
-        "genre": "Animation, Adventure, Family",
+        "genre": "Animation, Adventure",
         "runtimeMinutes": 125,
-        "status": "to watch"
+        "status": "to-watch"
     },
     {
         "id": "m3",
@@ -30,7 +30,7 @@
         "id":"m4",
         "title": "The Godfather",
         "year": 1972,
-        "genre": "Crime, Drama",
+        "genre": "Crime",
         "runtimeMinutes": 175,
         "status": "watching"
    }
