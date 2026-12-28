@@ -1,5 +1,7 @@
 import {MovieCard} from "./components/MovieCard";
 import type {Movie} from "./types/movie";
+import {PageHeader} from "./components/PageHeader";
+import { StatusMessage } from "./components/StatusMessage";
 
 const sampleMovies: Movie[] = [
   {
@@ -32,7 +34,11 @@ const sampleMovies: Movie[] = [
 function App() {
   return (
     <main>
-      <h1>My Movie Watchlist</h1>
+      <PageHeader title= "My Movie Watchlist" subtitle="your subtitles here"/>
+      <StatusMessage
+       kind="error"
+       message="this is a test error"
+       onRetry={() => console.log("Try again clicked")} />
       {sampleMovies.map((movie) => (
         <MovieCard key={movie.id} movie={movie} />
       ))}
