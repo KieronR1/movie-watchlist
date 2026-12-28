@@ -41,7 +41,7 @@
         "genre": "Action, Crime",
         "runtimeMinutes": 152,
         "status": "watched",
-        "rating": 10
+        "rating": 5
 
    },
    {
@@ -51,7 +51,7 @@
         "genre": "Action, Adeventure, Sci-Fi",
         "runtimeMinutes": 143,
         "status": "watched",
-        "rating": 10
+        "rating": 5
 
    },
    {
@@ -69,5 +69,21 @@
         "genre": "Action, Adventure, Sci-Fi",
         "runtimeMinutes": 150,
         "status": "to-watch"
+   },
+   {
+        "id":"m9",
+        "title": "The Matrix",
+        "year": 1999,
+        "genre": "Action, Sci-Fi",
+        "runtimeMinutes": 136,
+        "status": "to-watch"
+   },
+   {
+        "id":"m10",
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "year": 2001,
+        "genre": "Action, Adventure, Drama",
+        "runtimeMinutes": 178,
+        "status": "watching"
    }
 ]
