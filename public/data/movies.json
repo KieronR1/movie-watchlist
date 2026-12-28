@@ -3,7 +3,7 @@
         "id": "m1",
         "title": "Black Panther",
         "year": 2018,
-        "genre": "Action, Adventure, Sci-Fi",
+        "genre": "Action",
         "runtimeMinutes": 134,
         "status": "watched",
         "rating": 5
@@ -12,7 +12,7 @@
         "id": "m2",
         "title": "Spirited Away",
         "year": 2001,
-        "genre": "Animation, Adventure",
+        "genre": "Animation",
         "runtimeMinutes": 125,
         "status": "to-watch"
     },
@@ -20,7 +20,7 @@
         "id": "m3",
         "title": "Inception",
         "year": 2010,
-        "genre": "Action, Adventure, Sci-Fi",
+        "genre": "Sci-Fi",
         "runtimeMinutes": 148,
         "status": "watched",
         "rating": 4
@@ -38,7 +38,7 @@
         "id":"m5",
         "title": "The Dark Knight",
         "year": 2008,
-        "genre": "Action, Crime",
+        "genre": "Action",
         "runtimeMinutes": 152,
         "status": "watched",
         "rating": 5
@@ -48,7 +48,7 @@
         "id":"m6",
         "title": "The Avengers",
         "year": 2012,
-        "genre": "Action, Adeventure, Sci-Fi",
+        "genre": "Action",
         "runtimeMinutes": 143,
         "status": "watched",
         "rating": 5
@@ -58,7 +58,7 @@
         "id":"m7",
         "title": "Spider-Man: Into the Spider-Verse",
         "year": 2018,
-        "genre": "Animation, Action",
+        "genre": "Animation",
         "runtimeMinutes": 117,
         "status": "watching"
    },
@@ -66,7 +66,7 @@
         "id":"m8",
         "title": "Dune 3",
         "year": 2026,
-        "genre": "Action, Adventure, Sci-Fi",
+        "genre": "Sci-Fi",
         "runtimeMinutes": 150,
         "status": "to-watch"
    },
@@ -74,7 +74,7 @@
         "id":"m9",
         "title": "The Matrix",
         "year": 1999,
-        "genre": "Action, Sci-Fi",
+        "genre": "Sci-Fi",
         "runtimeMinutes": 136,
         "status": "to-watch"
    },
@@ -82,7 +82,7 @@
         "id":"m10",
         "title": "The Lord of the Rings: The Fellowship of the Ring",
         "year": 2001,
-        "genre": "Action, Adventure, Drama",
+        "genre": "Adventure",
         "runtimeMinutes": 178,
         "status": "watching"
    }
