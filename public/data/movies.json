@@ -33,5 +33,41 @@
         "genre": "Crime",
         "runtimeMinutes": 175,
         "status": "watching"
+   },
+   {
+        "id":"m5",
+        "title": "The Dark Knight",
+        "year": 2008,
+        "genre": "Action, Crime",
+        "runtimeMinutes": 152,
+        "status": "watched",
+        "rating": 10
+
+   },
+   {
+        "id":"m6",
+        "title": "The Avengers",
+        "year": 2012,
+        "genre": "Action, Adeventure, Sci-Fi",
+        "runtimeMinutes": 143,
+        "status": "watched",
+        "rating": 10
+
+   },
+   {
+        "id":"m7",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "year": 2018,
+        "genre": "Animation, Action",
+        "runtimeMinutes": 117,
+        "status": "watching"
+   },
+   {
+        "id":"m8",
+        "title": "Dune 3",
+        "year": 2026,
+        "genre": "Action, Adventure, Sci-Fi",
+        "runtimeMinutes": 150,
+        "status": "to-watch"
    }
 ]
