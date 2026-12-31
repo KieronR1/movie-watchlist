@@ -1,36 +1,21 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { MovieCard } from "../components/MovieCard";
 import { PageHeader } from "../components/PageHeader";
 import { StatusMessage } from "../components/StatusMessage";
-import {fetchMovies} from "../services/MovieServices";
-import type {LoadStatus, Movie} from "../types/movie";
+import { useMovieStore } from "../store/useMovieStore";
 
 export function MoviesPage() {
-    const [movies, setMovies] = useState<Movie[]>([]);
-    const [status, setStatus] = useState<LoadStatus>("loading");
-    const [attempt, setAttempt] = useState(1);
- 
-    useEffect(() => {
-        async function loadMovies() {
-            try {
-                const data = await fetchMovies();
-                setMovies(data);
-                setStatus("success");
-            } catch {
-                setStatus("error");
-            }
-        }
-        void loadMovies();
-        }, [attempt]);
-        
-        function handleRetry() {
-            setStatus("loading");
-            setAttempt(attempt + 1);
-    }
+  const movies = useMovieStore((state) => state.movies);
+  const status = useMovieStore((state) => state.status);
+  const loadMovies = useMovieStore((state) => state.loadMovies);
+
+  useEffect(() => {
+    void loadMovies();
+  }, [loadMovies]);
     return (
         <main>
             <PageHeader title="My movie Watchlist" subtitle= "keep track of films to watch and films you've seen"  />
-       { status === "loading" && (
+       { (status === "idle" || status === "loading") && (
         <StatusMessage kind="loading" message="Loading movies..." />
        )}
 
@@ -38,7 +23,7 @@ export function MoviesPage() {
         <StatusMessage
         kind="error"
         message="we couldn't load your movies."
-        onRetry={handleRetry} />
+        onRetry={loadMovies} />
        )}
  {/* if the status is success and the movies array is empty,
  we will show a message to the user that they need to add movies to their list */}
