@@ -1,4 +1,5 @@
 export type WatchlistStatus = 'to-watch' | 'watching' | 'watched' ;
+export type LoadStatus = 'loading' | 'success' | 'error';
 export interface Movie {
     id: string;
     title: string;
