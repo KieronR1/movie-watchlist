@@ -29,7 +29,7 @@ export function MoviesPage() {
     }
     return (
         <main>
-            <PageHeader title="My movie Watchlist" subtitle= "keep trrack of films to watch and films you've seen"  />
+            <PageHeader title="My movie Watchlist" subtitle= "keep track of films to watch and films you've seen"  />
        { status === "loading" && (
         <StatusMessage kind="loading" message="Loading movies..." />
        )}
@@ -40,8 +40,8 @@ export function MoviesPage() {
         message="we couldn't load your movies."
         onRetry={handleRetry} />
        )}
- /* if the status is success and the movies array is empty,
- we will show a message to the user that they need to add movies to their list */
+ {/* if the status is success and the movies array is empty,
+ we will show a message to the user that they need to add movies to their list */}
 
         {status === "success" && movies.length === 0 && (
             <StatusMessage
